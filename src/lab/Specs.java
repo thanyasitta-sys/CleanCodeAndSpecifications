@@ -17,6 +17,12 @@ package lab;
 public class Specs {
 
     // TODO ข้อ 4: เขียน JavaDoc ให้เมธอดนี้
+    /**
+     * หาตำแหน่งเลขใน arr ที่มีค่าเท่ากับ key
+     * @param arr ต้องไม่เป็น null
+     * @return ตำแหน่งที่เจอว่าตรง
+     * @throws llegalArgumentException ถ้า arr เป็น null
+     */
     public static int firstIndexOf(int[] arr, int key) {
         if (arr == null) throw new IllegalArgumentException("arr must not be null");
         for (int i = 0; i < arr.length; i++)
@@ -26,9 +32,10 @@ public class Specs {
 
     // TODO ข้อ 5: เขียน JavaDoc ให้เมธอดนี้
     /**
-     * 
-     * @param radius
-     * @return
+     * หาพื้นที่วงกลม
+     * @param radius ต้องมากกว่า 0
+     * @return พื้นที่วงกลม
+     * @throws llegalArgumentException ถ้า radius น้อยกว่า 0
      */
     public static double circleArea(double radius) {
         if (radius < 0) throw new IllegalArgumentException("radius must be >= 0");
@@ -38,6 +45,11 @@ public class Specs {
     // TODO ข้อ 6: เขียน JavaDoc ให้เมธอดนี้
     //   (เมธอดนี้ตัดช่องว่างหน้า-หลัง แล้วแปลงเป็นตัวพิมพ์เล็ก;
     //    input null ให้คืน string ว่าง)
+    /**
+     * ตัดช่องว่างหน้า-หลัง แล้วแปลงเป็นตัวพิมพ์เล็ก
+     * @param s ต้องเป็นข้อความ
+     * @return ข้อความที่ตัดช่องว่างหน้าหลังแล้ว
+     */
     public static String normalize(String s) {
         if (s == null) return "";
         return s.trim().toLowerCase();
